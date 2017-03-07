@@ -4,9 +4,13 @@
 JRE 1.8, Mysql , bash, python ,ant
 
 ### Getting Source:
-Get the latest version of source from git@github.com:ayadavumass/contextnet.git
+Get the latest version of source from https://github.com/ayadavumass/contextnet/archive/master.zip
+
+Extract to a local directory << dir_name >>
 
 ### Building from source : 
+
+$ cd << dir_name >>
 
 $ ant clean [deletes the previous built binaries]
 
