@@ -4,47 +4,42 @@ Prerequisites: `JRE 1.8`, `Mysql`, `bash`, `python`, `ant`
 
 
 ### Obtaining Source:
-Get the latest version of source from `https://github.com/ayadavumass/contextnet/archive/master.zip`
 
+Get the latest version of source using git.
 
+``````
+$ git clone https://github.com/ayadavumass/contextnet.git
+
+``````
 
 ### Building from source : 
 
-Extract to a local directory `<dir_name>`
 
 ``````
 
-$ cd <dir_name>`
+$ cd contextnet
 
-$ ant clean [deletes the previous built binaries]
+$ ant clean
 
-$ ant jar [builds the latest version of binaries]
+$ ant jar
 
 ``````
 
-This will create latest version of binaries in release directory, which will be created in the same directory after execution of ant jar.
+This will create latest version of binaries in release directory, which is created in the same directory.
 
 ### Running CNS locally : 
+
+Start Mysql server on the default port 3306.
+
+CNS takes 8000 as default port for listening using attributes mentioned in config file (location : `contextnet/locationSingleNodeConf/contextServiceConf/attributeInfo.txt`).
+
+Start a single node CNS instance as :
 
 ``````
 $ python ./scripts/StartContextService.py locationSingleNodeConf <mysql_username> <mysql_password>
 ``````
 
-Upon execution of this command , this will show you
-
-`#############Context service started##############`
-
-This will spawn one local instance of CNS listening on 127.0.0.1:8000. with information on attributes located in conf/locationSingleNodeConf/contextServiceConf/attributeInfo.txt
-
 Any logs pertaining to CNS are available in nohup.out which is present in same directory.  
-
-_Limitations_ : 
-
-Currently CNS assumes Mysql is running on default port 3306. If you have Mysql configured to run on different port then you need to change the StartContextService.py which is located in scripts directory. Edit the file by replacing 3306 with the port on which mysql is running.
-
-Also default script tries to use 8000 as the default port for CNS. If that port is not free it will throw an exception (logged in nohup.out) . If you wish to change the port you could do that by replacing 8000 with the free port in conf/locationSingleNodeConf/contextServiceConf/contextServiceNodeSetup.txt
-
-Even though Context service started message  is shown, we need to check nohup.out file if there are any exceptions.
 
 ### Running GNS locally : 
 
