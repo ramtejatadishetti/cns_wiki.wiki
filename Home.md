@@ -43,9 +43,15 @@ Any logs pertaining to CNS are available in nohup.out which is present in same d
 
 ### Running GNS locally : 
 
-You could get instruction on getting latest version of GNS and running GNS from here : `https://github.com/MobilityFirst/GNS/wiki/Getting-Started`
+Get the latest version of GNS.
+``````
+$ git clone https://github.com/MobilityFirst/GNS.git
+``````
 
-After getting the latest binaries and resolving prerequisites , you could start GNS server by
+Build GNS from source.
+`https://github.com/MobilityFirst/GNS/wiki/Building-from-source`
+
+After building GNS from source , you could start GNS server by
 
 ``````
 $ bin/gpServer.sh -DgigapaxosConfig=conf/gnsserver.1localCS.properties restart all
