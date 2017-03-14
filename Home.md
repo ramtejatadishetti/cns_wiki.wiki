@@ -38,7 +38,7 @@ Start a single node CNS instance as :
 ``````
 $ python ./scripts/StartContextService.py locationSingleNodeConf
 ``````
-After which user will be prompted mysql username & password.
+After which user will be prompted for mysql username & password.
 Any logs pertaining to CNS are available in nohup.out which is present in same directory.  
 
 ### Running GNS locally : 
