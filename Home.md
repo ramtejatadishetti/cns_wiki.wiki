@@ -36,9 +36,9 @@ CNS takes 8000 as default port for listening using attributes mentioned in confi
 Start a single node CNS instance as :
 
 ``````
-$ python ./scripts/StartContextService.py locationSingleNodeConf <mysql_username> <mysql_password>
+$ python ./scripts/StartContextService.py locationSingleNodeConf
 ``````
-
+After which user will be prompted mysql username & password.
 Any logs pertaining to CNS are available in nohup.out which is present in same directory.  
 
 ### Running GNS locally : 
